@@ -1,0 +1,16 @@
+name: NosmiItems
+version: 1.0
+main: ru.nosmiworld.nosmiitems.NosmiItems
+api-version: '1.21'
+author: NosmiWorld
+
+commands:
+  nitems:
+    description: Выдача кастомных предметов NosmiWorld
+    aliases: [nosmiitems]
+    permission: nosmiitems.admin
+    permission-message: "&cУ вас нет прав на эту команду!"
+
+permissions:
+  nosmiitems.admin:
+    default: op
